@@ -18,11 +18,14 @@ Hyperwurm is back\! puts you in control of the mighty, V12-powered Hyperwurm, ca
 - **Developer GitHub:** [https://github.com/TrueArChanum](<https://github.com/TrueArChanum>)
 - **itch.io:** [https://archanum1.itch.io/hyperwurm-is-back/](<https://archanum1.itch.io/hyperwurm-is-back/>)
 
-## 📜 Repository purpose
+<details>
+<summary>  📜 Repository purpose </summary>
 
 This repository contains public-facing information, links, credits and selected media related to Hyperwurm is back\!
 
 The actual game source code and private development materials are maintained separately.
+
+</details>
 
 ---
 
