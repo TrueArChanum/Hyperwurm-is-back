@@ -41,9 +41,12 @@ Built by ArChanum with assistance from 🤖 Copilot and 🧠 Grok (2025–2026).
 
 - ArChanum * Lead Developer
 
+<details>
+<summary> ➡️ And, yes\! ...the knight in armour is me. ⚔️ </summary>
+
 <img width="525" height="980" alt="ArChanum" src="https://github.com/user-attachments/assets/7102c4e2-b4fc-4d98-8001-ebc735b0f35b" />
 
-And, yes\! ...the knight in armour is me.
+</details>
 
 ### Technology
 
