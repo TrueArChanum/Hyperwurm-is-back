@@ -23,7 +23,7 @@ Hyperwurm is back\! puts you in control of the mighty, V12-powered Hyperwurm, ca
 
 This repository contains public-facing information, links, credits and selected media related to Hyperwurm is back\!
 
-The actual game source code and private development materials are maintained separately.
+The actual game source code and private development materials are maintained separately inside the [**Optolith Engine**](https://github.com/TrueArChanum/Optolith-Engine) .
 
 </details>
 
